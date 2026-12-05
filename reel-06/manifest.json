@@ -1,0 +1,27 @@
+{
+  "draft": "reel-06",
+  "instagramAccount": "@qblink.tech",
+  "pillar": "viral-stealth-dilemma (102-degree fever)",
+  "status": "PENDING_REVIEW",
+  "approvalMode": true,
+  "publishingBackend": "Zapier MCP (InstagramBusinessCLIAPI)",
+  "composition": "FeverDilemmaReel",
+  "coverComposition": "ReelCover06",
+  "dimensions": "1080x1920",
+  "fps": 30,
+  "durationSeconds": 28.43,
+  "audio": {
+    "voiceover": "voiceover.wav (edge-tts en-IN-PrabhatNeural rate=+16%, pause trim >0.20s)",
+    "tensionBed": "tension-pulse.wav (-22 dB during Scenes 1-4, dissolving into Scene 5)",
+    "sfx": "hud-tick.wav (HUD jumps) + whoosh-3d.wav (3D transitions) + chime-soft.wav (Scene 5 QBlink notification)",
+    "burnedInCaptions": "word_timings.json (82 words synced dynamically)"
+  },
+  "videoFile": "reel-06.mp4",
+  "coverFile": "cover-06.png",
+  "coverGridCropFile": "cover-06-grid-4x5.png",
+  "captionFile": "caption.txt",
+  "scriptFile": "script.txt",
+  "winningHook": "You have a 102 degree fever and walk into a Mumbai clinic at 6 PM.",
+  "pricingMentioned": false,
+  "createdAt": "2026-12-06T00:50:30+05:30"
+}
