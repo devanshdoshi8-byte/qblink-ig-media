@@ -1,0 +1,27 @@
+{
+  "draft": "reel-08",
+  "instagramAccount": "@qblink.tech",
+  "pillar": "viral-editorial-psychology (3 rules of waiting)",
+  "status": "PENDING_REVIEW",
+  "approvalMode": true,
+  "publishingBackend": "Zapier MCP (InstagramBusinessCLIAPI)",
+  "composition": "WaitPsychologyReel",
+  "coverComposition": "ReelCover08",
+  "dimensions": "1080x1920",
+  "fps": 30,
+  "durationSeconds": 52.89,
+  "audio": {
+    "voiceover": "voiceover.wav (edge-tts en-IN-PrabhatNeural rate=+18%, pause trim >0.15s)",
+    "rhythmBed": "upbeat-pulse.wav (-18 dB)",
+    "sfx": "hud-tick.wav (2.5s cuts) + chime-soft.wav (35.6s QBlink Phone reveal)",
+    "burnedInCaptions": "word_timings.json (156 words synced dynamically)"
+  },
+  "videoFile": "reel-08.mp4",
+  "coverFile": "cover-08.png",
+  "coverGridCropFile": "cover-08-grid-4x5.png",
+  "captionFile": "caption.txt",
+  "scriptFile": "script.txt",
+  "winningHook": "Ten minutes at home flies in a blink, ten minutes at a clinic makes your whole mood sink.",
+  "pricingMentioned": false,
+  "createdAt": "2026-12-06T14:31:00+05:30"
+}
