@@ -21,11 +21,11 @@
   "coverGridCropFile": "cover-07-grid-4x5.png",
   "publicMedia": {
     "repo": "https://github.com/devanshdoshi8-byte/qblink-ig-media",
-    "commit": "fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b",
-    "cdnBase": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b/reel-07",
-    "videoUrl": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b/reel-07/reel-07.mp4",
-    "coverUrl": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b/reel-07/cover-07.png",
-    "coverGrid4x5Url": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b/reel-07/cover-07-grid-4x5.png",
+    "commit": "fabbdb5b564e4f0c29790c09f815312b9f361555",
+    "cdnBase": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fabbdb5b564e4f0c29790c09f815312b9f361555/reel-07",
+    "videoUrl": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fabbdb5b564e4f0c29790c09f815312b9f361555/reel-07/reel-07.mp4",
+    "coverUrl": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fabbdb5b564e4f0c29790c09f815312b9f361555/reel-07/cover-07.png",
+    "coverGrid4x5Url": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fabbdb5b564e4f0c29790c09f815312b9f361555/reel-07/cover-07-grid-4x5.png",
     "verifiedHttpStatus": 200
   },
   "captionFile": "caption.txt",
