@@ -12,13 +12,22 @@
   "durationSeconds": 59.6,
   "audio": {
     "voiceover": "voiceover.wav (edge-tts en-IN-PrabhatNeural rate=+28%, pause trim >0.15s)",
-    "rhythmBed": "upbeat-pulse.wav (-20 dB)",
+    "rhythmBed": "upbeat-pulse.wav (-18 dB modern lo-fi/electronic pulse)",
     "sfx": "hud-tick.wav (2s cuts) + bass-drop-glitch.wav (3 full years) + chime-soft.wav (42.3s QBlink reveal)",
     "burnedInCaptions": "word_timings.json (198 words synced dynamically)"
   },
   "videoFile": "reel-07.mp4",
   "coverFile": "cover-07.png",
   "coverGridCropFile": "cover-07-grid-4x5.png",
+  "publicMedia": {
+    "repo": "https://github.com/devanshdoshi8-byte/qblink-ig-media",
+    "commit": "fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b",
+    "cdnBase": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b/reel-07",
+    "videoUrl": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b/reel-07/reel-07.mp4",
+    "coverUrl": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b/reel-07/cover-07.png",
+    "coverGrid4x5Url": "https://cdn.jsdelivr.net/gh/devanshdoshi8-byte/qblink-ig-media@fef94a5c1f4e9fac40a435d9f0a0c37e1238fd6b/reel-07/cover-07-grid-4x5.png",
+    "verifiedHttpStatus": 200
+  },
   "captionFile": "caption.txt",
   "scriptFile": "script.txt",
   "winningHook": "You guard your wallet, you guard your phone, yet three whole years of your life get stolen right from your own zone.",
